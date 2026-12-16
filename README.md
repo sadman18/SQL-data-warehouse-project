@@ -1,39 +1,24 @@
-# Data Warchouse and Analytics Project
+# SQL Data Warehouse & Analytics
 
-Welcome to the **Data Warehouse and Analytics Project** repository!
-This project demonstrates a comprehensive data warehousing and analytics solution, from building a data warehouse to generating actionable insights. 
-Designed as a portfolio project
-highlights industry best practices in data engineering and analytics.
+Portfolio project for building a SQL Server warehouse integrating ERP and CRM CSV data to support business analytics.
 
-Project Requirements
-##
+## Implementation status
+The inspected repository contains database initialization and Bronze-layer DDL/load scripts. Further transformation layers, source datasets, tests and reporting are planned or not present in the inspected tree.
 
-### Building the Data Warehouse (Data Engineering)
+## Structure
+- `scripts/init_database.sql`: database initialization.
+- `scripts/bronze/ddl_bronze.sql`: Bronze schema definitions.
+- `scripts/bronze/proc_load_bronze.sql`: Bronze ingestion procedure.
+- `Datasets/`, `docs/`, `tests/`: placeholder directories.
 
-#### Objective
-Develop a modern data warehouse using SQL Server to consolidate sales data, enabling analytical reporting and informed decision-making.
+## Getting started
+Use an isolated SQL Server development instance. Review all scripts, especially initialization and any drop statements, before execution. Configure local CSV paths and supply approved source datasets. Review initialization, DDL and load scripts in that order; execution has not been verified.
 
-> #### Specifications
-- **Data Sources**: Import data from two source systems (ERP and CRM) provided as CSV files.
-- **Data Quality**: Cleanse and resolve data quality issues prior to analysis.
-- **Integration**: Combine both sources into a single, user-friendly data model designed for analytical queries.
-- **Scope**: Focus on the latest dataset only; historization of data is not required.
-- **Documentation**: Provide clear documentation of the data model to support both business stakeholders and analytics teams.
+## Planned outcomes
+Data cleansing, integrated analytical models, customer behavior, product performance and sales-trend reporting.
 
-### BI: Analytics & Reporting (Data Analytics)
+## License
+[MIT License](LICENSE).
 
-> #### Objective
-Develop SQL-based analytics to deliver detailed insights into:
-- **Customer Behavior**
-- **Product Performance**
-- **Sales Trends**
-
-These insights empower stakeholders with key business metrics, enabling strategic decision-making.
-
-##
-
-This project is licensed under the [MIT License](LICENSE). You are free to use, modify, and share this project with proper attribution.
-
-## # About Me
-
-Hi there! I'm **Syed Sadman Mohammed** , worked in **Data & Business analyst in Alken Maes as Intern**. I want to be a professional on Data Engineering field.
+## Author
+Syed Sadman Mohammed — data engineering and analytics portfolio.
